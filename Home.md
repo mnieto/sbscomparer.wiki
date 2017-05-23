@@ -9,13 +9,13 @@ After compare, you can export the results to Excel.
 * Support clipboard and/or text files as source of data list
 * In future releases will support load data from Excel work sheets
 
-[image:original_lists.png]
+[[images/original_lists.png]]
 figure 1: _original list set_
 
 
-[image:pasted_data.png]
+[[images/pasted_data.png]]
 figure 2: _pasted data_
 
 
-[image:results.png]
+[[images/results.png]]
 figure 3: _results_
